@@ -66,8 +66,8 @@ p{margin:0}
 /* Hero */
 .hero{position:relative;min-height:calc(100svh - 64px);display:grid;place-items:center;overflow:hidden;padding:28px 0 108px}
 .hero-title{position:relative;z-index:1;font-weight:800;font-size:13.4vw;line-height:.8;letter-spacing:-.055em;text-align:center;width:92vw;margin:0;text-transform:uppercase;white-space:nowrap}
-.hero-subject{position:absolute;z-index:2;left:50%;top:67%;width:min(18vw,220px);transform:translate(-50%,0);animation:float 7s ease-in-out infinite}
-.hero-subject::after{content:"";position:absolute;z-index:-1;left:50%;bottom:1%;width:88%;height:26px;transform:translateX(-50%);pointer-events:none;background:radial-gradient(ellipse at center,rgb(20 23 28 / .32) 0%,rgb(20 23 28 / .12) 40%,transparent 72%)}
+.hero-subject{position:absolute;z-index:2;left:50%;top:73%;width:min(12.5vw,168px);transform:translate(-50%,0);animation:float 7s ease-in-out infinite}
+.hero-subject::after{content:"";position:absolute;z-index:-1;left:50%;bottom:16%;width:70%;height:18px;transform:translateX(-50%);pointer-events:none;background:radial-gradient(ellipse at center,rgb(20 23 28 / .28) 0%,rgb(20 23 28 / .08) 42%,transparent 72%)}
 .hero-cutout{width:100%;height:auto;display:block}
 .sweep{position:absolute;inset:0;pointer-events:none;z-index:2;
   -webkit-mask:url("img/hero-dana.webp") center/contain no-repeat;

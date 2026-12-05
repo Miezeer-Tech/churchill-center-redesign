@@ -591,7 +591,7 @@ def render_home(index_soup, sources):
     # hero
     hero = f'''<section class="hero" aria-label="The Churchill Center">
 <div class="hero-facts">
-<p class="hero-spec tl"><strong>Arcadia, CA</strong>289 W Huntington Dr</p>
+<p class="hero-spec tl"><strong>Arcadia, CA</strong>Our office</p>
 <p class="hero-spec tr"><strong>{PHONE}</strong><a href="{TEL}">Call the office</a></p>
 <p class="hero-spec bl"><strong>In person or virtual</strong>Consultations</p>
 <p class="hero-spec br"><strong>Mandarin spoken</strong><span class="cjk">我们讲普通话</span></p>
