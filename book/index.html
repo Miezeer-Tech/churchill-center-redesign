@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a visit | The Churchill Center</title>
+<meta name="description" content="Request a visit at the Arcadia office. The office will contact you to confirm.">
+<link rel="canonical" href="https://miezeer-tech.github.io/churchill-center-redesign/book/">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../wp-content/uploads/2024/11/cropped-Logo-Thechurchill.png">
+<link rel="preload" href="../assets/premium/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/premium/site.css?v=20261205c">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="head-in">
+<a class="logo" href="../index.html">Churchill Center</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="../services/">Treatments</a><a href="../ourdoctors/">About Dr. Churchill</a><a href="../guides/">Patient Guides</a><a href="../contact-us/">Contact</a><a class="book-link" href="../book/" aria-current="page">Book an appointment</a></nav>
+<div class="head-tools"><button class="text-btn" type="button" data-search-open>Search</button></div>
+</div></header>
+<dialog class="search" aria-label="Search the site">
+<form method="dialog" role="search"><label class="sr" for="q">Search the site</label>
+<input id="q" type="search" placeholder="Search treatments, articles, reviews" autocomplete="off">
+<button class="text-btn" value="cancel">Close</button></form>
+<p class="search-count" aria-live="polite"></p>
+<div class="search-res"></div>
+</dialog>
+<main id="main">
+<header class="page-hd"><div class="wt-top">
+<div class="wt-intro">
+<p class="crumb"><a href="../index.html">Home</a> / <span>Book a visit</span></p>
+<h1>Book a visit</h1>
+<p class="page-lead">Tell us a time that works. The Arcadia office will contact you to confirm.</p>
+</div>
+</div></header>
+<div class="page-body"><div class="grid book-layout">
+<form class="book-form" id="book-form" method="post" action="https://formsubmit.co/aaronfeilds@gmail.com" novalidate>
+<input type="hidden" name="_subject" value="New booking request — Churchill Center">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_next" value="https://miezeer-tech.github.io/churchill-center-redesign/book/thanks/">
+<p class="hp"><label for="company">Company</label><input id="company" type="text" name="_honey" tabindex="-1" autocomplete="off"></p>
+<div class="field">
+<label for="full-name">Full name</label>
+<input id="full-name" name="Full name" type="text" autocomplete="name" required aria-describedby="full-name-error">
+<p class="field-error" id="full-name-error" hidden>Please enter your full name.</p>
+</div>
+<div class="field">
+<label for="phone">Phone</label>
+<input id="phone" name="Phone" type="tel" autocomplete="tel" required aria-describedby="phone-error">
+<p class="field-error" id="phone-error" hidden>Please enter a phone number.</p>
+</div>
+<div class="field">
+<label for="email">Email</label>
+<input id="email" name="Email" type="email" autocomplete="email" required aria-describedby="email-error">
+<p class="field-error" id="email-error" hidden>Please enter a valid email address.</p>
+</div>
+<div class="field">
+<label for="treatment">Treatment</label>
+<select id="treatment" name="Treatment" required aria-describedby="treatment-error">
+<option value="">Choose a treatment</option>
+<option value="consultation">Not sure / consultation</option>
+<optgroup label="What brings you in">
+<option value="pain">Pain and nerve pain</option>
+<option value="recovery">Joint and injury recovery</option>
+<option value="energy">Energy and IV therapy</option>
+<option value="hormones">Hormones and wellness</option>
+<option value="weight">Weight</option>
+<option value="aesthetics">Aesthetics and beauty</option>
+<option value="detox">Detox and testing</option>
+</optgroup>
+<optgroup label="Treatments">
+<option value="iv-therapy">IV therapy and injections</option>
+<option value="nad">NAD</option>
+<option value="energy-iv">Energy IV</option>
+<option value="re-energize">Re-energize NAD + Recovery/Performance</option>
+<option value="nad-recovery">NAD IV + Recovery/Performance</option>
+<option value="recovery-performance">Recovery/Performance</option>
+<option value="tirzepeptide">Tirzepeptide</option>
+<option value="hypothyroidism">Hypothyroidism</option>
+<option value="womens-health">Women’s health</option>
+<option value="mens-health">Men’s health</option>
+<option value="prevention">Prevention</option>
+<option value="vibes">V.I.B.E.S.</option>
+<option value="acuroma">AcuRoma medical massage</option>
+<option value="joint-pain">Joint pain regeneration</option>
+<option value="shockwave">Shockwave therapy</option>
+<option value="trigeminal-neuralgia">Trigeminal neuralgia</option>
+<option value="migraine">Migraine and cluster headache</option>
+<option value="rejuvenation-women">Rejuvenation for women</option>
+<option value="rejuvenation-men">Rejuvenation for men</option>
+<option value="anti-aging-cream">Anti-aging cream</option>
+<option value="lumagenix">LumaGenix LED light therapy</option>
+<option value="detoxification">Detoxification</option>
+<option value="diagnostic-testing">Diagnostic testing</option>
+<option value="naturopathic-medicine">Naturopathic medicine</option>
+</optgroup>
+</select>
+<p class="field-error" id="treatment-error" hidden>Please choose a treatment.</p>
+</div>
+<fieldset>
+<legend>In person or virtual</legend>
+<div class="choice-row">
+<label><input type="radio" name="Visit" value="In person" required aria-describedby="visit-error"> In person</label>
+<label><input type="radio" name="Visit" value="Virtual"> Virtual</label>
+</div>
+<p class="field-error" id="visit-error" hidden>Please choose in person or virtual.</p>
+</fieldset>
+<div class="field">
+<label for="preferred-date">Preferred date</label>
+<input id="preferred-date" name="Preferred date" type="date" required aria-describedby="preferred-date-error">
+<p class="field-error" id="preferred-date-error" hidden>Please choose a date.</p>
+</div>
+<fieldset>
+<legend>Preferred time window</legend>
+<div class="choice-row">
+<label><input type="radio" name="Time window" value="Morning" required aria-describedby="time-error"> Morning</label>
+<label><input type="radio" name="Time window" value="Midday"> Midday</label>
+<label><input type="radio" name="Time window" value="Afternoon"> Afternoon</label>
+</div>
+<p class="field-error" id="time-error" hidden>Please choose a time window.</p>
+</fieldset>
+<fieldset>
+<legend>New or returning patient</legend>
+<div class="choice-row">
+<label><input type="radio" name="Patient" value="New" required aria-describedby="patient-error"> New</label>
+<label><input type="radio" name="Patient" value="Returning"> Returning</label>
+</div>
+<p class="field-error" id="patient-error" hidden>Please tell us if you are a new or returning patient.</p>
+</fieldset>
+<div class="field">
+<label for="notes">Notes (optional)</label>
+<textarea id="notes" name="Notes"></textarea>
+</div>
+<div class="field">
+<label class="check"><input id="consent" name="Consent" type="checkbox" value="I understand this is a request; the office will contact me to confirm." required aria-describedby="consent-error"> I understand this is a request; the office will contact me to confirm.</label>
+<p class="field-error" id="consent-error" hidden>Please confirm you understand this is a request.</p>
+</div>
+<button class="btn" type="submit">Request this time</button>
+</form>
+<aside class="book-aside">
+<h2>Arcadia office</h2>
+<p>289 W Huntington Dr, Ste 307, Arcadia, CA 91007</p>
+<p><a href="tel:626-842-9123">(626) 842-9123</a></p>
+<p>In person or virtual.</p>
+<p>Closed Friday.</p>
+</aside>
+</div></div>
+</main>
+<section class="close"><div class="grid close-grid">
+<h2 class="span-4">Prefer to call?</h2>
+<p>Arcadia office. In person or virtual. Friday closed.</p>
+<a class="btn" href="tel:626-842-9123">Call (626) 842-9123</a>
+</div></section>
+<footer>
+<nav class="legal" aria-label="Legal and more">
+<a href="../privacy-policy/">Privacy</a>
+<a href="../terms-conditions/">Terms</a>
+<a href="../faq/">FAQ</a>
+<a href="../category/reviews/">Reviews</a>
+<a href="../dr-dana-show/">Dr. Dana Show</a>
+<a href="https://thechurchillcenter.store/">Shop</a>
+<a href="tel:626-842-9123">(626) 842-9123</a>
+<span>289 W Huntington Dr, Ste 307, Arcadia, CA 91007</span>
+<span>© The Churchill Center</span>
+</nav>
+</footer>
+<script src="../assets/premium/site.js?v=20261205c" defer></script>
+</body>
+</html>

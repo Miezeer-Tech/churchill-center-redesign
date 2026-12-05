@@ -83,32 +83,72 @@
   }
   filt();
 })();
-/* Scheduling URL from the live appointments page iframe: https://calendly.com/drdana707/ */
 (function(){
-  var CALENDLY_URL="https://calendly.com/drdana707/";
-  var css=document.createElement("link");
-  css.rel="stylesheet";
-  css.href="https://assets.calendly.com/assets/external/widget.css";
-  document.head.appendChild(css);
-  var js=document.createElement("script");
-  js.src="https://assets.calendly.com/assets/external/widget.js";
-  js.async=true;
-  document.head.appendChild(js);
-  function openCalendly(url){
-    if(window.Calendly&&Calendly.initPopupWidget){
-      Calendly.initPopupWidget({url:url});
-      return true;
-    }
-    return false;
+  var form=document.getElementById("book-form");
+  if(!form)return;
+  var date=document.getElementById("preferred-date");
+  var treatment=document.getElementById("treatment");
+  function pad(n){return (n<10?"0":"")+n}
+  if(date){
+    var now=new Date();
+    date.min=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+    date.addEventListener("input",function(){checkFriday(date);});
   }
-  document.addEventListener("click",function(e){
-    var a=e.target.closest("a");
-    if(!a)return;
-    var href=a.getAttribute("href")||"";
-    var calendly=href.match(/https?:\/\/calendly\.com\/[^\s"'#]+/);
-    var book=/appointments\/?(?:index\.html)?(?:#.*)?$/.test(href);
-    if(!calendly&&!book)return;
-    var url=calendly?calendly[0]:CALENDLY_URL;
-    if(openCalendly(url))e.preventDefault();
+  function checkFriday(input){
+    if(!input.value){input.setCustomValidity("");return false}
+    var d=new Date(input.value+"T00:00:00");
+    var friday=d.getDay()===5;
+    input.setCustomValidity(friday?"The office is closed on Friday. Please choose another day.":"");
+    return friday;
+  }
+  var slug=new URLSearchParams(location.search).get("treatment");
+  if(slug&&treatment&&treatment.querySelector('option[value="'+slug.replace(/"/g,"")+'"]')) treatment.value=slug;
+  function errorFor(el){
+    var id=el.getAttribute("aria-describedby");
+    if(id) return document.getElementById(id.split(" ")[0]);
+    var box=el.closest(".field,fieldset");
+    return box?box.querySelector(".field-error"):null;
+  }
+  function show(el,msg){
+    var err=errorFor(el);
+    if(err){err.hidden=!msg;err.textContent=msg||"";}
+    if(el.setAttribute) el.setAttribute("aria-invalid",msg?"true":"false");
+  }
+  function fieldMessage(el){
+    if(el===date&&checkFriday(el)) return el.validationMessage;
+    if(el.validity&&el.validity.valid) return "";
+    if(el.id==="full-name") return "Please enter your full name.";
+    if(el.id==="phone") return "Please enter a phone number.";
+    if(el.id==="email") return "Please enter a valid email address.";
+    if(el.id==="treatment") return "Please choose a treatment.";
+    if(el.id==="preferred-date") return el.validationMessage||"Please choose a date.";
+    if(el.name==="Visit") return "Please choose in person or virtual.";
+    if(el.name==="Time window") return "Please choose a time window.";
+    if(el.name==="Patient") return "Please tell us if you are a new or returning patient.";
+    if(el.id==="consent") return "Please confirm you understand this is a request.";
+    return "Please check this field.";
+  }
+  function groupControl(name){
+    return form.querySelector('[name="'+name+'"]');
+  }
+  form.addEventListener("submit",function(e){
+    var first=null;
+    ["full-name","phone","email","treatment","preferred-date"].forEach(function(id){
+      var el=document.getElementById(id);
+      var msg=fieldMessage(el);
+      show(el,msg);
+      if(msg&&!first) first=el;
+    });
+    ["Visit","Time window","Patient"].forEach(function(name){
+      var el=groupControl(name);
+      var msg=el.validity.valid?"":fieldMessage(el);
+      show(el,msg);
+      if(msg&&!first) first=el;
+    });
+    var consent=document.getElementById("consent");
+    var cmsg=fieldMessage(consent);
+    show(consent,cmsg);
+    if(cmsg&&!first) first=consent;
+    if(first){e.preventDefault();first.focus();}
   });
 })();
