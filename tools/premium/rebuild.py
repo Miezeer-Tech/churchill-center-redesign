@@ -638,6 +638,10 @@ def render_home(index_soup, sources):
     for cells in hours_rows:
         day, hours = cells[0], cells[1]
         extra = cells[2] if len(cells) > 2 and cells[2] else ""
+        # Owner confirmed the Arcadia office is closed on Friday.
+        if day.lower() == "friday":
+            rows.append((day, "Closed"))
+            continue
         val = esc(hours) + (f". {esc(extra)}" if extra else "")
         rows.append((day, val))
     if zoom:
