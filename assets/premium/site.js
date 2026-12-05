@@ -83,32 +83,3 @@
   }
   filt();
 })();
-/* Scheduling URL from the live appointments page iframe: https://calendly.com/drdana707/ */
-(function(){
-  var CALENDLY_URL="https://calendly.com/drdana707/";
-  var css=document.createElement("link");
-  css.rel="stylesheet";
-  css.href="https://assets.calendly.com/assets/external/widget.css";
-  document.head.appendChild(css);
-  var js=document.createElement("script");
-  js.src="https://assets.calendly.com/assets/external/widget.js";
-  js.async=true;
-  document.head.appendChild(js);
-  function openCalendly(url){
-    if(window.Calendly&&Calendly.initPopupWidget){
-      Calendly.initPopupWidget({url:url});
-      return true;
-    }
-    return false;
-  }
-  document.addEventListener("click",function(e){
-    var a=e.target.closest("a");
-    if(!a)return;
-    var href=a.getAttribute("href")||"";
-    var calendly=href.match(/https?:\/\/calendly\.com\/[^\s"'#]+/);
-    var book=/appointments\/?(?:index\.html)?(?:#.*)?$/.test(href);
-    if(!calendly&&!book)return;
-    var url=calendly?calendly[0]:CALENDLY_URL;
-    if(openCalendly(url))e.preventDefault();
-  });
-})();
