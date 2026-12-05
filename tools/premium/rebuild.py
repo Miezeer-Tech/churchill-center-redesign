@@ -591,14 +591,14 @@ def render_home(index_soup, sources):
     # hero
     hero = f'''<section class="hero" aria-label="The Churchill Center">
 <div class="hero-facts">
-<p class="hero-spec tl"><strong>Arcadia, CA</strong>The only office</p>
+<p class="hero-spec tl"><strong>Arcadia, CA</strong>289 W Huntington Dr</p>
 <p class="hero-spec tr"><strong>{PHONE}</strong><a href="{TEL}">Call the office</a></p>
 <p class="hero-spec bl"><strong>In person or virtual</strong>Consultations</p>
 <p class="hero-spec br"><strong>Mandarin spoken</strong><span class="cjk">我们讲普通话</span></p>
 </div>
 <h1 class="hero-title"><span class="sr">The Churchill Center</span><span aria-hidden="true">Churchill</span></h1>
 <div class="hero-subject">
-<img class="hero-cutout" src="assets/premium/img/hero-dana.webp" alt="Dr. Dana Churchill, NMD" width="1024" height="993" fetchpriority="high" decoding="async">
+<img class="hero-cutout" src="assets/premium/img/hero-dana.webp" alt="Dr. Dana Churchill, NMD" width="1024" height="857" fetchpriority="high" decoding="async">
 <span class="sweep" aria-hidden="true"></span>
 </div>
 <div class="dock">
