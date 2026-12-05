@@ -359,7 +359,7 @@ main>.block:nth-child(even){background:var(--paper)}
 .wt-addons:has(> :nth-child(2):last-child),.wt-addons:has(> :nth-child(4):last-child){grid-template-columns:1fr 1fr}
 .wt-iv{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgb(20 23 28 / .04),0 12px 32px rgb(20 23 28 / .05)}
 .wt-plain,.wt-note{display:flex;flex-direction:column;height:auto;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgb(20 23 28 / .04),0 12px 32px rgb(20 23 28 / .05)}
-.wt-addons:has(> .wt-plain){align-items:start}
+.wt-addons:has(> .wt-plain),.wt-addons:has(> .wt-note){align-items:start}
 .wt-notes{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
 .wt-notes:has(> :nth-child(2):last-child),.wt-notes:has(> :nth-child(4):last-child){grid-template-columns:1fr 1fr}
 .wt-note{gap:8px;padding:20px}
