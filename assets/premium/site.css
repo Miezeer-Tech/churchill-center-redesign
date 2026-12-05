@@ -332,13 +332,13 @@ main>.block:nth-child(even){background:var(--paper)}
 }
 
 /* Treatment and need pages. Same system as the weight page. */
-.wt-top{align-items:stretch;row-gap:24px}
-.wt-intro{grid-column:1 / span 7;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:16px 0}
-.wt-top:not(:has(.wt-hero-img)) .wt-intro{grid-column:1 / -1}
-.wt-intro .crumb,.wt-intro .eyebrow,.wt-intro h1,.wt-intro .page-lead{grid-column:auto;max-width:none;margin:0}
+.wt-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);column-gap:24px;row-gap:24px;align-items:center;max-width:1440px;margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+.wt-top:not(:has(.wt-hero-img)){grid-template-columns:minmax(0,1fr)}
+.wt-intro{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:16px 0;min-width:0}
+.wt-intro .crumb,.wt-intro .eyebrow,.wt-intro h1,.wt-intro .page-lead{max-width:none;margin:0}
 .wt-intro h1{font-size:clamp(44px,5vw,68px);letter-spacing:-.04em;line-height:.98}
 .wt-intro .page-lead{font-size:20px;line-height:1.45;max-width:28em}
-.wt-hero-img{grid-column:8 / -1;width:100%;height:100%;min-height:320px;object-fit:cover;object-position:center;border-radius:12px;align-self:stretch}
+.wt-hero-img{width:100%;height:340px;max-height:340px;min-height:0;min-width:0;object-fit:cover;object-position:center;border-radius:12px}
 .wt-page{row-gap:40px}
 .wt-panel{grid-column:1/-1;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:12px;box-shadow:0 1px 2px rgb(20 23 28 / .04),0 12px 32px rgb(20 23 28 / .05);padding:32px;display:grid;gap:24px}
 .wt-panel h2{font-size:clamp(28px,3vw,36px);letter-spacing:-.03em;margin:0}
@@ -348,6 +348,8 @@ main>.block:nth-child(even){background:var(--paper)}
 .wt-includes li{display:flex;align-items:center;gap:8px}
 .wt-includes li::before{content:"✓";color:var(--accent);font-weight:700;font-size:16px}
 .wt-doses{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.wt-doses.cols-3{grid-template-columns:repeat(3,1fr)}
+.wt-page>.wt-note{grid-column:1/-1}
 .wt-dose{padding:24px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);text-align:center;background:#fff;transition:background .15s,border-color .15s}
 .wt-dose:hover{background:color-mix(in srgb,var(--accent) 10%,#fff);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
 .wt-dose b{display:block;font-size:22px;font-weight:500;letter-spacing:-.03em}
@@ -355,14 +357,24 @@ main>.block:nth-child(even){background:var(--paper)}
 .wt-panel .btn{justify-self:start}
 .wt-addons{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
 .wt-addons:has(> :nth-child(2):last-child),.wt-addons:has(> :nth-child(4):last-child){grid-template-columns:1fr 1fr}
-.wt-iv,.wt-plain{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgb(20 23 28 / .04),0 12px 32px rgb(20 23 28 / .05)}
+.wt-iv{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgb(20 23 28 / .04),0 12px 32px rgb(20 23 28 / .05)}
+.wt-plain,.wt-note{display:flex;flex-direction:column;height:auto;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgb(20 23 28 / .04),0 12px 32px rgb(20 23 28 / .05)}
+.wt-addons:has(> .wt-plain){align-items:start}
+.wt-notes{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.wt-notes:has(> :nth-child(2):last-child),.wt-notes:has(> :nth-child(4):last-child){grid-template-columns:1fr 1fr}
+.wt-note{gap:8px;padding:20px}
+.wt-note h3{margin:0;font-size:20px;letter-spacing:-.02em}
+.wt-note h3 a{color:var(--ink);text-decoration:none}
+.wt-note p{margin:0;color:var(--muted);font-size:17px;line-height:1.4}
+.wt-note .btn,.wt-note .wt-read{margin-top:auto;align-self:flex-start}
+.wt-read{color:var(--ink);font-weight:500;text-underline-offset:3px}
 .wt-iv>a{display:block;line-height:0}
 .wt-iv img{width:100%;height:200px;object-fit:cover;object-position:center;background:#fff;display:block}
 .wt-iv img.wt-contain,.wt-hero-img.wt-contain{object-fit:contain;background:#fff}
 .wt-iv-body{display:flex;flex-direction:column;gap:12px;padding:20px;flex:1}
 .wt-iv h3,.wt-plain h3{margin:0;font-size:22px}
 .wt-iv h3 a,.wt-plain h3 a{color:var(--ink);text-decoration:none}
-.wt-iv ul,.wt-copy ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:17px;line-height:1.5}
+.wt-iv ul,.wt-copy ul,ul.wt-copy{margin:0;padding:0;list-style:none;color:var(--muted);font-size:17px;line-height:1.5}
 .wt-iv li,.wt-copy li{padding:6px 0;border-top:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
 .wt-iv .btn,.wt-plain .btn{margin-top:auto;align-self:flex-start}
 .wt-price{margin:0;color:var(--accent);font-size:22px;font-weight:600;letter-spacing:-.03em;line-height:1.2}
@@ -388,11 +400,11 @@ main>.block:nth-child(even){background:var(--paper)}
 .wt-prose .prose img{max-width:100%;height:auto;border-radius:12px}
 .wt-prose .guide-fig img{border-radius:12px}
 @media(max-width:860px){
-  .wt-intro,.wt-hero-img{grid-column:1/-1}
-  .wt-hero-img{min-height:220px;max-height:240px;order:2}
-  .wt-doses{grid-template-columns:1fr 1fr}
+  .wt-top{grid-template-columns:minmax(0,1fr)}
+  .wt-hero-img{height:220px;min-height:0;max-height:220px;order:2}
+  .wt-doses,.wt-doses.cols-3{grid-template-columns:1fr}
   .wt-doses>:last-child:nth-child(odd){grid-column:1/-1}
-  .wt-addons,.wt-addons:has(> :nth-child(2):last-child),.wt-addons:has(> :nth-child(4):last-child),.wt-posts,.wt-feature{grid-template-columns:1fr}
+  .wt-addons,.wt-addons:has(> :nth-child(2):last-child),.wt-addons:has(> :nth-child(4):last-child),.wt-notes,.wt-notes:has(> :nth-child(2):last-child),.wt-notes:has(> :nth-child(4):last-child),.wt-posts,.wt-feature{grid-template-columns:1fr}
   .wt-feature img{height:200px}
   .wt-panel{padding:20px}
 }
