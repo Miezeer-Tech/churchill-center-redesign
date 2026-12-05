@@ -11,21 +11,33 @@
 <link rel="preload" href="../../assets/premium/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/premium/site.css">
 <style>
-.wt-menu{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.wt-card{display:flex;flex-direction:column;margin:0;padding:0 0 16px;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);min-width:0}
-.wt-card img{width:100%;height:160px;object-fit:contain;background:#fff;display:block}
-.wt-card h3{margin:14px 16px 0;font-size:20px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
-.wt-price{margin:6px 16px 0;color:var(--accent);font:600 18px/1.3 var(--font)}
-.wt-card p,.wt-card li{margin:0;color:var(--muted);font-size:16px;line-height:1.45}
-.wt-card .wt-note{margin:8px 16px 0}
-.wt-card ul{margin:8px 16px 0;padding-left:1.15em}
-.wt-card .btn{margin:14px 16px 0;align-self:flex-start}
-.wt-link{grid-column:1/-1;display:grid;grid-template-columns:160px 1fr auto;gap:16px 24px;align-items:center;padding:16px 0;border-top:var(--rule);border-bottom:var(--rule)}
-.wt-link img{width:160px;height:110px;object-fit:cover}
-.wt-link h3{margin:0;font-size:22px}
-.wt-link h3 a{color:var(--ink);text-decoration:none}
-@media(max-width:900px){.wt-menu{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.wt-menu{grid-template-columns:1fr}.wt-link{grid-template-columns:1fr}}
+.page-hd h1,.page-hd .page-lead,.page-hd .eyebrow,.page-hd .crumb{grid-column:1/-1;max-width:none}
+.wt-note{grid-column:1/-1;margin:0;color:var(--muted);font-size:17px;line-height:1.45}
+.wt-prices,.wt-addons{grid-column:1/-1;display:grid;gap:16px;align-items:stretch}
+.wt-prices{grid-template-columns:repeat(5,1fr)}
+.wt-addons{grid-template-columns:repeat(3,1fr)}
+.wt-card{display:flex;flex-direction:column;height:100%;margin:0;padding:0 0 16px;background:#fff;border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);min-width:0}
+.wt-card img{width:100%;height:140px;object-fit:contain;background:#fff;display:block}
+.wt-card h3{margin:16px 16px 0;font-size:20px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
+.wt-price{margin:8px 16px 0;color:var(--accent);font:600 20px/1.2 var(--font)}
+.wt-card ul{margin:10px 16px 0;padding:0;list-style:none;color:var(--muted);font-size:16px;line-height:1.45}
+.wt-card li{margin:0}
+.wt-card .btn{margin:16px 16px 0;align-self:flex-start;margin-top:auto}
+.wt-wide{grid-column:1/-1;display:grid;grid-template-columns:200px 1fr auto;align-items:center;padding:0;gap:0 24px}
+.wt-wide img{width:200px;height:140px;object-fit:cover}
+.wt-wide h3{margin:0}
+.wt-wide h3 a{color:var(--ink);text-decoration:none}
+.wt-wide .btn{margin:0 16px 0 0}
+.wt-more{display:contents}
+.wt-more a.list-row{grid-template-columns:1fr}
+@media(max-width:900px){
+  .wt-prices{grid-template-columns:1fr}
+  .wt-addons{grid-template-columns:1fr}
+  .wt-wide{grid-template-columns:1fr}
+  .wt-wide img{width:100%;height:160px}
+  .wt-wide h3{margin:16px 16px 0}
+  .wt-wide .btn{margin:16px}
+}
 </style>
 </head>
 <body data-root="../../">
@@ -51,29 +63,30 @@
 </div></header>
 <div class="page-body"><div class="grid">
 <h2 class="span-12">Tirzepeptide, 4 weeks</h2>
-<p class="span-12 lead-in">To speed up metabolism, increase nutritional status, fat burning and inhibit appetite and increase energy: Recommended 1 IV/week or every other week, for 4 week intervals; while doing Tirzepeptide weekly 4 shots.</p>
-<div class="wt-menu">
-<article class="wt-card"><h3>Tirzepeptide 10mg</h3><p class="wt-price">$595.00</p><p class="wt-note">All 4 weeks. Each Package comes with 2 Terminator injections, 1 consultation and 3 weigh-ins per month.</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
-<article class="wt-card"><h3>Tirzepeptide 20mg</h3><p class="wt-price">$750.00</p><p class="wt-note">All 4 weeks. Each Package comes with 2 Terminator injections, 1 consultation and 3 weigh-ins per month.</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
-<article class="wt-card"><h3>Tirzepeptide 30mg</h3><p class="wt-price">$870.00</p><p class="wt-note">All 4 weeks. Each Package comes with 2 Terminator injections, 1 consultation and 3 weigh-ins per month.</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
-<article class="wt-card"><h3>Tirzepeptide 40mg</h3><p class="wt-price">$995.00</p><p class="wt-note">All 4 weeks. Each Package comes with 2 Terminator injections, 1 consultation and 3 weigh-ins per month.</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
-<article class="wt-card"><h3>Tirzepeptide 60mg</h3><p class="wt-price">$1195.00</p><p class="wt-note">All 4 weeks. Each Package comes with 2 Terminator injections, 1 consultation and 3 weigh-ins per month.</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<p class="wt-note">Each Package comes with 2 Terminator injections, 1 consultation and 3 weigh-ins per month.</p>
+<div class="wt-prices">
+<article class="wt-card"><h3>10mg</h3><p class="wt-price">$595.00</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<article class="wt-card"><h3>20mg</h3><p class="wt-price">$750.00</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<article class="wt-card"><h3>30mg</h3><p class="wt-price">$870.00</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<article class="wt-card"><h3>40mg</h3><p class="wt-price">$995.00</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<article class="wt-card"><h3>60mg</h3><p class="wt-price">$1195.00</p><a class="btn" href="../../appointments/">Book an appointment</a></article>
 </div>
 <h2 class="span-12">Weight-loss IV add-ons</h2>
-<p class="span-12 lead-in">Add onto to any weight loss packages above: 1 IV/week.</p>
-<div class="wt-menu">
-<article class="wt-card"><img src="../../assets/clinic/iv/img-9.jpg" alt="IV drip bag"><h3>NAD IV 150 mg</h3><ul><li>1 NAD IV 150 mg $200.00, time: 1 hr.</li><li>2 NAD IV 150 mg $375.00</li><li>4 NAD IV 150 mg $725.00</li></ul><a class="btn" href="../../appointments/">Book an appointment</a></article>
-<article class="wt-card"><img src="../../assets/clinic/iv/img-9.jpg" alt="IV drip bag"><h3>Recovery/Performance</h3><ul><li>1 — Recovery/Performance: $275.00, time 1 hr.</li><li>2 — Revovery/Performamce $499.00</li><li>3 — Recovery/Performance: $975.00</li></ul><a class="btn" href="../../appointments/">Book an appointment</a></article>
-<article class="wt-card"><img src="../../assets/clinic/iv/img-9.jpg" alt="IV drip bag"><h3>NAD IV + Recovery/Performance</h3><ul><li>1 NAD IV 150 mg + Recovery/Performance: $450.00, time 1 hr.</li><li>1 NAD IV 250 mg + Recovery/Performance: $695.00, time 2 hrs.</li></ul><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<p class="wt-note">1 IV/week. <a href="../../treatments/iv-therapy-and-injections/#weight-loss">Details on the IV therapy page</a>.</p>
+<div class="wt-addons">
+<article class="wt-card"><img src="../../assets/clinic/iv/img-9.jpg" alt="IV drip bag"><h3>NAD IV 150 mg</h3><ul><li>$200.00 · 1 hr</li><li>$375.00 · 2</li><li>$725.00 · 4</li></ul><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<article class="wt-card"><img src="../../assets/clinic/iv/img-9.jpg" alt="IV drip bag"><h3>Recovery/Performance</h3><ul><li>$275.00 · 1 hr</li><li>$499.00 · 2</li><li>$975.00 · 3</li></ul><a class="btn" href="../../appointments/">Book an appointment</a></article>
+<article class="wt-card"><img src="../../assets/clinic/iv/img-9.jpg" alt="IV drip bag"><h3>NAD IV + Recovery/Performance</h3><ul><li>$450.00 · 1 hr</li><li>$695.00 · 2 hrs</li></ul><a class="btn" href="../../appointments/">Book an appointment</a></article>
 </div>
 <h2 class="span-12">Hypothyroidism treatment</h2>
-<div class="wt-link"><img src="../../wp-content/uploads/2025/03/Best-Medication-for-hypothyroidism.jpg" alt="A clinician examining the neck"><div><h3><a href="../../treatments/hypothyroidism/">Hypothyroidism Treatment</a></h3></div><a class="btn" href="../../appointments/">Book an appointment</a></div>
+<article class="wt-card wt-wide"><img src="../../wp-content/uploads/2025/03/Best-Medication-for-hypothyroidism.jpg" alt="A clinician examining the neck"><h3><a href="../../treatments/hypothyroidism/">Hypothyroidism Treatment</a></h3><a class="btn" href="../../appointments/">Book an appointment</a></article>
 <h2 class="span-12">Read more about weight</h2>
-<a class="list-row" href="../../functional-medicine-for-weight-loss-hope-for-everyone-whos-tried-everything/"><span class="list-title">Functional Medicine for Weight Loss: Hope for Everyone Who’s Tried Everything</span><span class="finder-sum">Article</span></a>
-<a class="list-row" href="../../latest-drugs-for-weight-loss/"><span class="list-title">Latest Drugs for Weight Loss</span><span class="finder-sum">Article</span></a>
-<a class="list-row" href="../../some-people-just-cant-lose-weight-heres-why-thyroid-expert-talk-with-dr-dana-churchill-nd-2/"><span class="list-title">Some People Just Can’t Lose Weight – Here’s Why</span><span class="finder-sum">Article</span></a>
-<a class="list-row" href="../../i-couldnt-lose-weight-until-this-thyroid-cortisol-igf-1-what-my-doctor-missed/"><span class="list-title">I Couldn’t Lose Weight—Until This | Thyroid, Cortisol, IGF-1</span><span class="finder-sum">Article</span></a>
-<a class="list-row" href="../../services/"><span class="list-title">All treatments</span></a>
+<div class="wt-more">
+<a class="list-row" href="../../functional-medicine-for-weight-loss-hope-for-everyone-whos-tried-everything/"><span class="list-title">Functional Medicine for Weight Loss: Hope for Everyone Who’s Tried Everything</span></a>
+<a class="list-row" href="../../latest-drugs-for-weight-loss/"><span class="list-title">Latest Drugs for Weight Loss</span></a>
+<a class="list-row" href="../../some-people-just-cant-lose-weight-heres-why-thyroid-expert-talk-with-dr-dana-churchill-nd-2/"><span class="list-title">Some People Just Can’t Lose Weight – Here’s Why</span></a>
+<a class="list-row" href="../../i-couldnt-lose-weight-until-this-thyroid-cortisol-igf-1-what-my-doctor-missed/"><span class="list-title">I Couldn’t Lose Weight—Until This | Thyroid, Cortisol, IGF-1</span></a>
+</div>
 </div></div>
 </main>
 <section class="close"><div class="grid close-grid">
