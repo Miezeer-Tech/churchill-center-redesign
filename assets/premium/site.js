@@ -151,4 +151,6 @@
     if(cmsg&&!first) first=consent;
     if(first){e.preventDefault();first.focus();}
   });
+  var nx=document.getElementById("book-next");
+  if(nx&&location.protocol.indexOf("http")===0){var pre=/^\/churchill-center-redesign(\/|$)/.test(location.pathname)?"/churchill-center-redesign":"";nx.value=location.origin+pre+"/book/thanks/";}
 })();
