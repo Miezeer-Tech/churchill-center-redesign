@@ -533,3 +533,11 @@ main>.block:nth-child(even){background:var(--paper)}
 @media(max-width:860px){
   .book-form,.book-aside{grid-column:1/-1}
 }
+/* Turbo Boost (LiquiXO) add-on */
+.tb-points{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.tb-points li{position:relative;padding-left:22px;font-size:17px;line-height:1.5;color:var(--muted)}
+.tb-points li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.tb-points strong{color:var(--ink);font-weight:600}
+.tb-panel .wt-price{margin:0}
+.tb-rocket{font-size:.85em}
+#rp-addons>p,#iv-addons>p{margin:0;color:var(--muted)}
