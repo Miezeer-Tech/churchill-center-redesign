@@ -1,4 +1,19 @@
 (function(){
+  document.querySelectorAll(".yt-play").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id=btn.getAttribute("data-yt");
+      var title=(btn.getAttribute("aria-label")||"").replace(/^Play /,"");
+      var frame=btn.parentElement;
+      var iframe=document.createElement("iframe");
+      iframe.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1";
+      iframe.title=title;
+      iframe.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+      iframe.setAttribute("allowfullscreen","");
+      iframe.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+      frame.replaceChildren(iframe);
+      iframe.focus();
+    });
+  });
   document.querySelectorAll("[data-tier-switch]").forEach(function(group){
     var buttons=[].slice.call(group.querySelectorAll("button[data-tier]"));
     var root=group.parentElement;
