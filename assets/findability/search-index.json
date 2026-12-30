@@ -524,8 +524,8 @@
   {
     "t": "Programs",
     "u": "programs/",
-    "d": "Focused programs at the Arcadia office, including The Churchill Nerve Health Program and The Churchill Trigeminal Neuralgia Program.",
-    "x": "programs bundles nerve health neuropathy trigeminal"
+    "d": "Focused programs at the Arcadia office, including Nerve Health, Trigeminal Neuralgia, Hypothyroid, and Hashimoto's.",
+    "x": "programs bundles nerve health neuropathy trigeminal hypothyroid hashimoto thyroid"
   },
   {
     "t": "The Churchill Nerve Health Program",
@@ -538,5 +538,17 @@
     "u": "programs/trigeminal-neuralgia/",
     "d": "A focused 3-month root-cause program for trigeminal neuralgia. Basic $5,150, Moderate $7,950, Intensive $12,250. Individual results vary.",
     "x": "trigeminal neuralgia facial nerve pain shock chewing Arcadia"
+  },
+  {
+    "t": "The Churchill Hypothyroid & Subclinical Hypothyroid Program",
+    "u": "programs/hypothyroid/",
+    "d": "A focused 3-month root-cause program for hypothyroidism and subclinical hypothyroidism. Basic $3,250, Moderate $3,850, Intensive $4,750. Individual results vary.",
+    "x": "hypothyroid subclinical thyroid adrenals Arcadia"
+  },
+  {
+    "t": "The Churchill Hashimoto's Autoimmune Thyroid Program",
+    "u": "programs/hashimotos/",
+    "d": "A root-cause 3-month program for Hashimoto's. Basic $4,750, Moderate $5,850, Intensive $7,250, Regenerative $8,663–$9,468. Individual results vary.",
+    "x": "hashimoto autoimmune thyroid adrenals regenerative IV Arcadia"
   }
 ]
