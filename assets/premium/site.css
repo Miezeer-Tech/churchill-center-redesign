@@ -632,6 +632,14 @@ main>.block:nth-child(even){background:var(--paper)}
 .prog-visual .page-lead{max-width:42em}
 .tier-grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .tier-best{margin:0;font-size:16px;line-height:1.45}
+.tier-points{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.tier-points li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px;align-items:start;font-size:15px;line-height:1.35}
+.tier-points svg{width:16px;height:16px;margin-top:2px;color:var(--accent)}
+.tier-card details{border-top:var(--rule);padding-top:8px}
+.tier-card details p{font-size:15px;line-height:1.45}
+.read-more{margin:0}
+.read-more summary{cursor:pointer;font-weight:500;font-size:16px}
+.read-more p{margin-top:8px}
 .thyroid-links{display:flex;flex-wrap:wrap;gap:10px}
 .thyroid-links a{font-weight:500}
 .tier-card .tier-kicker{margin:0;color:var(--accent);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
