@@ -22,14 +22,6 @@
       img:"assets/premium/video/detox-epoch.jpg",
       alt:"Epoch TV episode image for How to Detox the Right Way"
     },
-    "thyroid-epoch":{
-      href:"https://www.theepochtimes.com/epochtv/some-people-just-cant-lose-weight-heres-why-thyroid-expert-talk-with-dr-dana-churchill-nd-5643580",
-      external:true,
-      title:"Some People Just Can't Lose Weight, Here's Why: Thyroid Expert Talk With Dr. Dana Churchill, ND",
-      label:"Watch Dr. Churchill on Epoch TV",
-      img:"assets/premium/video/thyroid-epoch.jpg",
-      alt:"Dr. Dana Churchill on the Epoch TV thyroid expert talk"
-    },
     "thyroid-talk":{
       href:"some-people-just-cant-lose-weight-heres-why-thyroid-expert-talk-with-dr-dana-churchill-nd-2/",
       external:false,
