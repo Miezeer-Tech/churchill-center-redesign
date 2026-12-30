@@ -524,13 +524,19 @@
   {
     "t": "Programs",
     "u": "programs/",
-    "d": "Focused programs at the Arcadia office, including The Churchill Neuropathy Reversal Program.",
-    "x": "programs bundles neuropathy reversal"
+    "d": "Focused programs at the Arcadia office, including The Churchill Nerve Health Program and The Churchill Trigeminal Neuralgia Program.",
+    "x": "programs bundles nerve health neuropathy trigeminal"
   },
   {
-    "t": "The Churchill Neuropathy Reversal Program",
+    "t": "The Churchill Nerve Health Program",
     "u": "programs/neuropathy/",
     "d": "A focused 3-month root-cause program for peripheral neuropathy. Basic $4,950, Moderate $7,810, Intensive $11,995. Individual results vary.",
-    "x": "neuropathy nerve pain burning numbness tingling peptides IV care credit Arcadia"
+    "x": "nerve health neuropathy nerve pain burning numbness tingling peptides IV care credit Arcadia"
+  },
+  {
+    "t": "The Churchill Trigeminal Neuralgia Program",
+    "u": "programs/trigeminal-neuralgia/",
+    "d": "A focused 3-month root-cause program for trigeminal neuralgia. Basic $5,150, Moderate $7,950, Intensive $12,250. Individual results vary.",
+    "x": "trigeminal neuralgia facial nerve pain shock chewing Arcadia"
   }
 ]
