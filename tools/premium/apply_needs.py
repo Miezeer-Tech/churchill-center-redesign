@@ -36,12 +36,12 @@ NEEDS = [
         "id": "recovery",
         "slug": "needs/recovery/",
         "title": "Joint and injury recovery",
-        "card": "AcuRoma medical massage on this site. Joint pain and shockwave open the live site.",
-        "intro": "AcuRoma medical massage is on this site. Joint pain regeneration and shockwave therapy open the live site.",
+        "card": "AcuRoma medical massage on this site. Joint pain and joint care open the live site.",
+        "intro": "AcuRoma medical massage is on this site. Joint pain regeneration and joint care open the live site.",
         "pages": [
             ("acuroma-wellness-lymphatic-therapy/", "AcuRoma™ Wellness & Lymphatic Therapy", "On this site"),
             ("https://thechurchillcenter.com/?page_id=11881", "Joint Pain Regeneration Treatment", "Page on the live site (not included in this test copy)."),
-            ("https://thechurchillcenter.com/?page_id=12132", "Shockwave Therapy", "Page on the live site (not included in this test copy)."),
+            ("https://thechurchillcenter.com/?page_id=12132", "Joint care", "Page on the live site (not included in this test copy)."),
         ],
     },
     {
@@ -259,7 +259,7 @@ def write_homepage():
     hours = [
         ("Monday", "9am to 5pm. General Service"),
         ("Tuesday", "9am to 5pm"),
-        ("Wednesday", "9am to 7pm. IV therapy (9am-4pm) and Blood Draws (9am-12 pm) Only"),
+        ("Wednesday", "9am to 5pm. IV therapy (9am-4pm) and Blood Draws (9am-12 pm) Only"),
         ("Thursday", "9am to 5pm. General Service"),
         ("Friday", "Closed"),
         ("Saturday", "9am to 1pm. By Appointment Only: General Service"),
