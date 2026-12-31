@@ -767,7 +767,7 @@ def render_services(path, main):
         )
     r = lambda t: relpath(path, t)
     return f'''<header class="page-hd"><div class="grid"><h1>Treatments and services</h1>
-<p class="page-lead">Search by a concern, or browse the list. Each row opens a page already on this site, except Joint Pain Regeneration and Shockwave Therapy, which open the live site.</p></div></header>
+<p class="page-lead">Search by a concern, or browse the list. Each row opens a page already on this site, except Joint Pain Regeneration and Joint care, which open the live site.</p></div></header>
 <div class="page-body"><div class="grid" data-finder>
 <div class="finder-bar"><label class="sr" for="fq">Search treatments</label>
 <input id="fq" type="search" placeholder="Thyroid, detox, skin" autocomplete="off"></div>
